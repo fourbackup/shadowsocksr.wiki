@@ -41,3 +41,4 @@
 
 如果以上协议你还发现存在弱点，请留言告诉我，大家一起讨论——by Breakwa11
 
++ [讨论](https://github.com/gwuhaolin/blog/issues/12)
