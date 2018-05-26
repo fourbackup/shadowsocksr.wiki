@@ -1,3 +1,6 @@
++ wiki原始记录 [from](https://github.com/iMeiji/shadowsocks_install/wiki) 
++ code [from](https://github.com/ToyoDAdoubi/shadowsocksr)
+
 **本脚本适用环境：**  
 系统支持：CentOS，Debian，Ubuntu  
 内存要求：≥128M  
